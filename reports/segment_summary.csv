@@ -1,0 +1,5 @@
+segment,customers,avg_recency_days,avg_orders,avg_spend,return_rate,share_of_revenue_%
+At risk (few orders),1154,169.34,3.16,2172.24,0.17,7.7
+Champions (high value),593,68.78,15.78,23970.61,0.14,43.6
+Lost / inactive,1199,544.04,2.0,2231.25,0.15,8.2
+Regular / growing,1307,154.72,7.35,10116.08,0.14,40.5
