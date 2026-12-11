@@ -12,7 +12,7 @@ import streamlit as st
 
 ROOT = Path(__file__).resolve().parent
 
-st.set_page_config(page_title="E-commerce Customer Analytics", page_icon="🛒")
+st.set_page_config(page_title="E-commerce Customer Analytics | Surya Prakash", page_icon="🛒")
 st.title("🛒 E-commerce Customer Analytics")
 st.caption("Customer segments (RFM + KMeans) and order return risk. Trained on simulated orders.")
 
