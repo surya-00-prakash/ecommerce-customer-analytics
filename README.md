@@ -1,5 +1,7 @@
 # 🛒 E-commerce Customer Analytics
 
+**▶ [Try the live app](https://surya-ecommerce-analytics.streamlit.app)**
+
 Customer segmentation (RFM + KMeans) and order return-risk prediction, with a Streamlit app.
 Python, pandas, scikit-learn, Streamlit.
 
