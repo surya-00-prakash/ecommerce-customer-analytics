@@ -1,5 +1,5 @@
-segment,customers,avg_recency_days,avg_orders,avg_spend,return_rate,share_of_revenue_%
-At risk (few orders),1154,169.34,3.16,2172.24,0.17,7.7
-Champions (high value),593,68.78,15.78,23970.61,0.14,43.6
-Lost / inactive,1199,544.04,2.0,2231.25,0.15,8.2
-Regular / growing,1307,154.72,7.35,10116.08,0.14,40.5
+segment,customers,avg_recency_days,avg_orders,avg_spend,avg_review,total_revenue,revenue_share_%
+Lapsed one-time buyers,55430,291.3,1.0,155.5,4.7,8616973.6,55.9
+Unhappy one-time buyers,18237,256.0,1.0,176.5,1.9,3219505.5,20.9
+Recent one-time buyers,16881,46.1,1.0,161.1,4.6,2720246.6,17.6
+Repeat customers,2801,220.3,2.1,308.6,4.2,864357.2,5.6

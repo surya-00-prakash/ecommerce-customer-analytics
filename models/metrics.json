@@ -1,0 +1,101 @@
+{
+ "results": {
+  "Base rate": {
+   "ROC_AUC": 0.5,
+   "PR_AUC": 0.102
+  },
+  "Logistic regression": {
+   "ROC_AUC": 0.677,
+   "PR_AUC": 0.252
+  },
+  "Gradient boosting": {
+   "ROC_AUC": 0.691,
+   "PR_AUC": 0.313
+  }
+ },
+ "best": "Gradient boosting",
+ "n_orders": 96469,
+ "bad_rate": 0.131,
+ "cats": [
+  "auto",
+  "baby",
+  "bed_bath_table",
+  "computers_accessories",
+  "cool_stuff",
+  "electronics",
+  "fashion_bags_accessories",
+  "furniture_decor",
+  "garden_tools",
+  "health_beauty",
+  "housewares",
+  "office_furniture",
+  "other",
+  "perfumery",
+  "pet_shop",
+  "sports_leisure",
+  "stationery",
+  "telephony",
+  "toys",
+  "watches_gifts"
+ ],
+ "states": [
+  "AC",
+  "AL",
+  "AM",
+  "AP",
+  "BA",
+  "CE",
+  "DF",
+  "ES",
+  "GO",
+  "MA",
+  "MG",
+  "MS",
+  "MT",
+  "PA",
+  "PB",
+  "PE",
+  "PI",
+  "PR",
+  "RJ",
+  "RN",
+  "RO",
+  "RR",
+  "RS",
+  "SC",
+  "SE",
+  "SP",
+  "TO"
+ ],
+ "pays": [
+  "boleto",
+  "credit_card",
+  "debit_card",
+  "voucher"
+ ],
+ "late_effect": {
+  "7+ days early": [
+   0.092,
+   71298
+  ],
+  "0-7 days early": [
+   0.105,
+   17341
+  ],
+  "1-3 days late": [
+   0.195,
+   2662
+  ],
+  "3-7 days late": [
+   0.618,
+   1819
+  ],
+  "7+ days late": [
+   0.789,
+   3304
+  ]
+ },
+ "n_customers": 93349,
+ "repeat_share": 0.03,
+ "test_n": 25352
+}
